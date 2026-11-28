@@ -30,7 +30,6 @@
         <li><a href="#projects" class="nav__link">Projects</a></li>
         <li><a href="#experience" class="nav__link">Experience</a></li>
         <li><a href="#blog" class="nav__link">Blog</a></li>
-        <li><a href="#technologies" class="nav__link">Technologies</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
       </ul>
       <a class="nav__external" href="https://github.com/mingyu012605" target="_blank" rel="noopener">GitHub ↗</a>
@@ -161,6 +160,18 @@
                 <span class="project-carousel__slide-tag">Sensorimotor Physiology Research</span>
               </article>
 
+              <article class="project-carousel__slide" data-dialog="dialog-hacker-fab" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
+                <img src="assets/images/hacker-fab/vanhf-banner.png" alt="Vancouver Hacker Fab banner — student-run micro-fabrication team making chips from scratch" loading="lazy" />
+                <span class="project-carousel__slide-badge">Design Team</span>
+                <span class="project-carousel__slide-tag">UBC Hacker Fab — Stepper &amp; Furnace</span>
+              </article>
+
+              <article class="project-carousel__slide" data-dialog="dialog-energy-harvesting" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
+                <img src="assets/images/energy-harvesting/harvester-schematic-cover.png" alt="KiCad schematic of the energy-harvester coil-output test board: rectifier, BQ25570 PMIC, op-amp coil-voltage amplifier, switchable load bank, and Arduino Nano" loading="lazy" />
+                <span class="project-carousel__slide-badge">Recent Research</span>
+                <span class="project-carousel__slide-tag">Energy Harvesting — PCB Coils</span>
+              </article>
+
               <article class="project-carousel__slide" data-dialog="dialog-formalink" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
                 <img src="assets/images/formalink/model-assistant-chat.jpg" alt="FormaLink workspace with the AI model assistant applying a chat-driven edit to a 3D building model" loading="lazy" />
                 <span class="project-carousel__slide-badge">Featured Research</span>
@@ -196,6 +207,27 @@
               </ul>
               <p class="project-carousel__detail-metric">2.5 cm ATE RMSE on the TUM RGB-D benchmark</p>
               <button class="case-study-btn" data-dialog="dialog-slam" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
+            </div>
+
+            <div class="project-carousel__detail-panel" data-carousel-panel hidden>
+              <p class="project-carousel__detail-meta">Design Team</p>
+              <h3 class="project-carousel__detail-title">UBC Hacker Fab — Lithography Stepper &amp; Tube Furnace</h3>
+              <p class="project-carousel__detail-desc">Electrical subteam member on a student-built lithography stepper and temperature-controlled tube furnace — a 3-axis motor-control board in KiCad, camera-based stage calibration, and thermocouple-based PID furnace control.</p>
+              <ul class="tag-list">
+                <li>KiCad</li><li>ESP32</li><li>Arduino</li><li>Thermocouple</li><li>Lithography</li><li>Furnace</li>
+              </ul>
+              <p class="project-carousel__detail-metric"><a href="https://www.ubcfab.com/" target="_blank" rel="noopener">ubcfab.com ↗</a></p>
+              <button class="case-study-btn" data-dialog="dialog-hacker-fab" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
+            </div>
+
+            <div class="project-carousel__detail-panel" data-carousel-panel hidden>
+              <p class="project-carousel__detail-meta">Recent Research</p>
+              <h3 class="project-carousel__detail-title">Energy Harvesting — Magnet–Membrane Vibration Harvester</h3>
+              <p class="project-carousel__detail-desc">Research assistant designing PCB coils for an electromagnetic vibration energy harvester — 2-layer planar and 4-layer embedded-cavity spiral inductors, plus a coil-output test-board schematic.</p>
+              <ul class="tag-list">
+                <li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Energy Harvesting</li><li>Magnetics</li>
+              </ul>
+              <button class="case-study-btn" data-dialog="dialog-energy-harvesting" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
             </div>
 
             <div class="project-carousel__detail-panel" data-carousel-panel hidden>
@@ -248,10 +280,16 @@
             <p class="timeline-item__desc">Building a real-time sensing and Visual-Inertial SLAM pipeline &mdash; Raspberry Pi camera, IMU sensing, ORB-SLAM3, and physical movement validation &mdash; supervised by Dr. Jean-S&eacute;bastien Blouin and Dr. Jesse Charlton.</p>
           </li>
           <li class="timeline-item">
-            <p class="timeline-item__date">Summer 2026</p>
-            <h3 class="timeline-item__role">Structural Optimization Research Assistant</h3>
-            <p class="timeline-item__org">UBC Civil Engineering &mdash; Laboratory for Structural Efficiency (LASE)</p>
-            <p class="timeline-item__desc">Civil engineering research on structural efficiency and BIM-integrated design workflows, adapting a MATLAB SIMP topology-optimization framework for a marine thruster foundation, under Dr. Jasmin Jelovica.</p>
+            <p class="timeline-item__date">Sep 2026 &ndash; Present</p>
+            <h3 class="timeline-item__role">Electrical Subteam Member, Design Team</h3>
+            <p class="timeline-item__org">UBC Hacker Fab</p>
+            <p class="timeline-item__desc">Designing electronics for a student-built lithography stepper and tube furnace &mdash; a 3-axis motor-control board in KiCad, camera-based stage calibration, and thermocouple-based PID furnace control.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-item__date">Nov 2026 &ndash; Present</p>
+            <h3 class="timeline-item__role">Energy Harvesting Research Assistant</h3>
+            <p class="timeline-item__org">University of British Columbia</p>
+            <p class="timeline-item__desc">Designing PCB coils for an electromagnetic magnet&ndash;membrane vibration energy harvester &mdash; 2-layer planar and 4-layer embedded-cavity spiral inductors in KiCad, plus a coil-output test-board schematic.</p>
           </li>
           <li class="timeline-item timeline-item--current">
             <p class="timeline-item__date">2023 &ndash; Current</p>
@@ -268,34 +306,6 @@
         <p class="section-eyebrow"><span class="section-eyebrow__num">04</span><span class="section-eyebrow__dash" aria-hidden="true"></span></p>
         <h2 class="section-title">Blog</h2>
         <p class="blog-empty">No posts yet &mdash; check back soon.</p>
-      </div>
-    </section>
-
-    <!-- ================= TECHNOLOGIES ================= -->
-    <section id="technologies" class="skills">
-      <div class="section-inner reveal">
-        <div class="skills__head">
-          <div>
-            <p class="section-eyebrow"><span class="section-eyebrow__num">05</span><span class="section-eyebrow__dash" aria-hidden="true"></span></p>
-            <h2 class="section-title">Technologies</h2>
-            <p class="section-lede">Languages, frameworks, and engineering tools I use across these projects.</p>
-          </div>
-          <button class="skills__toggle" id="skillsToggle" aria-label="Pause scrolling" aria-pressed="false">
-            <svg class="skills__toggle-icon skills__toggle-icon--pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-            <svg class="skills__toggle-icon skills__toggle-icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7V5z" /></svg>
-          </button>
-        </div>
-      </div>
-      <div class="tag-marquee">
-        <ul class="tag-list tag-list--marquee" id="skillsMarquee">
-          <li class="tag--robotics">C++</li><li class="tag--robotics">Python</li><li class="tag--engineering">MATLAB</li>
-          <li class="tag--software">TypeScript</li><li class="tag--software">JavaScript</li><li class="tag--software">Node.js</li>
-          <li class="tag--robotics">ROS2</li><li class="tag--robotics">OpenCV</li><li class="tag--software">Three.js</li>
-          <li class="tag--engineering">Topology Optimization (SIMP)</li><li class="tag--engineering">Finite-Element Analysis</li>
-          <li class="tag--software">IFC / BIM</li><li class="tag--software">Socket.IO</li><li class="tag--robotics">Raspberry Pi</li>
-          <li class="tag--engineering">Structural Mechanics</li><li class="tag--engineering">Numerical Simulation</li>
-          <li class="tag--software">Unity</li><li class="tag--software">Git / GitHub</li>
-        </ul>
       </div>
     </section>
 
@@ -619,6 +629,145 @@
         <p>The biggest lesson was isolating variables in a system with many moving parts: camera-only runs to remove the IMU as a variable, dataset baselines to rule out hardware before blaming the algorithm, and diagnostics (tracking state, feature counts, IMU sample rate) instead of judging the system from a single trajectory screenshot. Several "SLAM problems" — the portproxy misroute, the scale error, the axis-offset confusion — turned out to be systems or math-convention issues once properly isolated, which changed how I approach debugging integrated hardware/software pipelines going forward.</p>
       </section>
 
+    </div>
+  </dialog>
+
+  <!-- ============ UBC HACKER FAB CASE STUDY ============ -->
+  <dialog id="dialog-hacker-fab" class="case-dialog">
+    <div class="case-dialog__inner">
+      <button class="case-dialog__close" data-close-dialog aria-label="Close case study">&times;</button>
+      <header class="case-header">
+        <p class="case-header__eyebrow">Design Team — UBC Hacker Fab, Electrical Subteam Member, Sep 2026 – Present</p>
+        <h2 class="case-header__title">Lithography Stepper &amp; Tube Furnace Electronics</h2>
+        <p class="case-header__subtitle">Electrical subteam member on a student-built lithography stepper and temperature-controlled tube furnace.</p>
+        <a href="https://www.ubcfab.com/" target="_blank" rel="noopener" class="case-header__live-link">🔗 UBC Hacker Fab — ubcfab.com ↗</a>
+      </header>
+
+      <section class="case-section"><h3>Problem / Goal</h3>
+        <p>Our team is building an open-source lithography stepper and a tube furnace for thin-film and oxidation experiments. Both need reliable electronics: the stepper needs repeatable multi-axis stage motion, and the furnace needs temperature measurement and control it can trust at high temperatures.</p>
+      </section>
+
+      <section class="case-section"><h3>My Role</h3>
+        <p>As a member of the electrical subteam, I designed the stepper's motor-control board in KiCad, worked on camera-based calibration of the stage, and built the furnace's thermocouple measurement and control path. The stepper's GUI and GRBL-based motion software come from the open-source Hacker Fab Stepper V2 project; my work is the hardware around it and the integration for our build.</p>
+      </section>
+
+      <section class="case-section"><h3>Part 1 — Lithography Stepper</h3>
+        <p>The stepper projects a pattern onto a photoresist-coated chip, then moves the chip under the optics to align and expose the next field, so the stage has to move precisely and repeatably on three axes.</p>
+
+        <div class="gallery gallery--story" data-gallery="hacker-fab-stepper-assembly">
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-assembly.jpg">
+            <img src="assets/images/hacker-fab/stepper-assembly.jpg" alt="Assembled lithography stepper: motorized XYZ stage with stepper motors, FLIR camera and optics, and the projector and electronics stack on a black base" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>The assembled stepper:</strong> the motorized stage with its stepper motors (left), the FLIR camera and optics looking down the exposure path (centre), and the projector and electronics stack on the base (right).</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-stage.jpg">
+            <img src="assets/images/hacker-fab/stepper-stage.jpg" alt="Lithography stepper XY stage with micrometer actuators and a NEMA stepper motor, wired to an Arduino CNC shield" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>The stage:</strong> the stepper's XY stage, with micrometer heads driven by stepper motors through 3D-printed couplers, wired here to an off-the-shelf Arduino CNC shield. The custom board below replaces that breadboard-level wiring.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>Stepper motor-control board.</strong> A 3-axis board in KiCad built around an Arduino Nano running GRBL, with sockets for three TMC2209 stepper drivers, limit-switch inputs, and a MOSFET-switched vacuum pump, with a power budget of about 22&nbsp;W. Power comes in through a 12&nbsp;V barrel jack, a fuse, and a Schottky diode for reverse-polarity protection. Each driver socket has its own 100&nbsp;µF bulk capacitor. The pump is switched low-side by a logic-level IRLZ44N MOSFET with a gate resistor, a pull-down, and a flyback diode.</p>
+
+        <div class="gallery gallery--story" data-gallery="hacker-fab-stepper-board">
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/motor-board-layout.jpg">
+            <img src="assets/images/hacker-fab/motor-board-layout.jpg" alt="KiCad PCB layout of the stepper motor-control board: Arduino Nano footprint, three pairs of 8-pin driver sockets, motor and limit-switch connectors, fuse, barrel jack, and IRLZ44N MOSFET" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Motor-control board in KiCad:</strong> the Arduino Nano on the left, three driver sockets (pairs of 8-pin headers) with motor and limit-switch connectors along the top, and the 12&nbsp;V input (barrel jack, fuse, Schottky diode) plus the IRLZ44N pump switch along the bottom. The +12&nbsp;V rail is routed as a wide trace to each driver's bulk capacitor.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>Stage calibration.</strong> Motor step counts only show where the motors <em>think</em> the stage is, so they can't detect backlash in the lead screws or micrometers. To measure actual stage motion, a FLIR Blackfly S camera looks at the sample surface, and image correlation between frames reports the shift in pixels and micrometers alongside a focus score.</p>
+
+        <div class="gallery gallery--story" data-gallery="hacker-fab-calibration">
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stage-camera-shift.png">
+            <img src="assets/images/hacker-fab/stage-camera-shift.png" alt="Camera view of a sample surface with on-screen focus score, mean brightness, saturation, and measured image shift in pixels and micrometers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Calibration view:</strong> the live camera feed with a focus metric (current vs. best), exposure stats, and the measured frame-to-frame shift (dx, dy in pixels and µm, plus correlation response). Comparing this measured shift with the commanded move is how backlash shows up.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Stage-calibration measurements with the Blackfly S camera are ongoing. I'll publish backlash numbers once they're measured under repeatable conditions.</p>
+      </section>
+
+      <section class="case-section"><h3>Part 2 — Tube Furnace</h3>
+        <p>The furnace heats samples inside a tube for thin-film and oxidation experiments, targeting up to 1000&nbsp;°C, so it needs temperature measurement and control it can trust across that whole range.</p>
+
+        <div class="gallery gallery--story" data-gallery="hacker-fab-furnace">
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/furnace-tube-heater.jpg">
+            <img src="assets/images/hacker-fab/furnace-tube-heater.jpg" alt="Clear furnace tube with a heating element wound around its middle section and coated, resting on aluminium foil on an oven tray" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>The furnace tube:</strong> the clear process tube with the heating element wound around its middle section and coated, during the furnace build.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/furnace-setup.jpg">
+            <img src="assets/images/hacker-fab/furnace-setup.jpg" alt="Tube furnace bench setup: furnace enclosure, solid-state relay on a metal plate, breadboard with ESP32 and thermocouple amplifier, buck converter, and laptop" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Furnace bench setup:</strong> the furnace enclosure (top), the solid-state relay mounted on a metal plate (right), and the breadboard with the ESP32 and thermocouple amplifier (centre), powered from a buck converter (left), with the laptop logging over WebSocket.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>Measurement &amp; control.</strong> A K-type thermocouple feeds an AD8495 thermocouple amplifier, which an ESP32 reads and passes to an Arduino PID controller. The controller drives a solid-state relay with time-proportioning (on/off duty over a fixed window) and logs temperature over WebSocket for live monitoring.</p>
+
+        <p><strong>Debugging.</strong> While testing the furnace's measurement path, I found that the amplifier/ADC chain saturates at about 750&nbsp;°C, below the 1000&nbsp;°C target. Past that point the reading stops tracking the real temperature, so the PID loop would be controlling on a clipped signal. I reported the limit and the required hardware change to the furnace lead, rather than letting the controller run on a reading that looks valid but is wrong.</p>
+
+        <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Temperature logging and furnace characterization are underway, working toward dry-oxidation test runs.</p>
+      </section>
+
+      <section class="case-section"><h3>Technologies</h3>
+        <ul class="tag-list tag-list--wrap"><li>KiCad</li><li>Arduino Nano / GRBL</li><li>TMC2209</li><li>ESP32</li><li>AD8495 / K-type thermocouple</li><li>PID control</li><li>Solid-state relay</li><li>WebSocket</li><li>FLIR Blackfly S</li><li>Lithography</li></ul>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- ============ ENERGY HARVESTING CASE STUDY ============ -->
+  <dialog id="dialog-energy-harvesting" class="case-dialog">
+    <div class="case-dialog__inner">
+      <button class="case-dialog__close" data-close-dialog aria-label="Close case study">&times;</button>
+      <header class="case-header">
+        <p class="case-header__eyebrow">Recent Research — Research Assistant, Nov 2026 – Present</p>
+        <h2 class="case-header__title">Magnet–Membrane Vibration Energy Harvester</h2>
+        <p class="case-header__subtitle">Research assistant designing PCB coils for an electromagnetic vibration energy harvester.</p>
+        <a href="assets/docs/energy-harvester-schematic.pdf" target="_blank" rel="noopener" class="case-header__live-link">📄 View coil-output test-board schematic (PDF) ↗</a>
+      </header>
+
+      <section class="case-section"><h3>Problem / Goal</h3>
+        <p>An electromagnetic vibration harvester turns mechanical vibration into electricity: a magnet on a vibrating membrane moves relative to a coil and induces a voltage in it. To keep the harvester compact, the coil needs to be a printed spiral on a PCB, as close to the magnet as possible, with mounting features for the shaker that drives it and the membrane structure that carries the magnet.</p>
+      </section>
+
+      <section class="case-section"><h3>System / Architecture</h3>
+        <p><strong>v1: 2-layer planar coil.</strong> A spiral inductor on the top copper layer, with the inner end brought out through a via and a bottom-layer return trace to a two-pad test point. The board also has four 2.1&nbsp;mm and one 3.2&nbsp;mm mounting holes for the shaker and membrane fixture.</p>
+        <p><strong>v2: 4-layer embedded-cavity coil.</strong> Same footprint and mounting pattern, but a depth-controlled cavity (11.0&nbsp;mm diameter, 0.8&nbsp;±&nbsp;0.1&nbsp;mm deep) is milled from the top through F.Cu and In1.Cu down to In2.Cu. This recesses the coil region so the magnet can sit closer to the windings.</p>
+
+        <div class="gallery gallery--story" data-gallery="harvester-coils">
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v1-2layer-gerber.png">
+            <img src="assets/images/energy-harvesting/coil-v1-2layer-gerber.png" alt="Gerber viewer render of the 2-layer coil board: blue top-layer spiral, yellow bottom-layer return trace, test pads, and mounting holes" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>v1 Gerbers (2-layer):</strong> the top-layer spiral (blue) with its bottom-layer return (yellow) running from the centre via to the test pads, plus the mounting holes, as the fab's Gerber viewer renders them.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v2-4layer-cavity-gerber.png">
+            <img src="assets/images/energy-harvesting/coil-v2-4layer-cavity-gerber.png" alt="Gerber viewer render of the 4-layer coil board with the inner-layer spiral, cavity outline, and fabrication note for depth-controlled milling" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>v2 Gerbers (4-layer, cavity):</strong> the spiral on an inner layer, the circular cavity outline around it, and the fabrication note on a user layer specifying the milling: top (F.Cu + In1.Cu) down to In2.Cu, 0.8&nbsp;mm ± 0.1&nbsp;mm deep, 11.0&nbsp;mm diameter.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v2-kicad-layout.png">
+            <img src="assets/images/energy-harvesting/coil-v2-kicad-layout.png" alt="KiCad PCB editor view of the cavity coil board: orange spiral coil inside the cavity outline, two-pad test point, and five mounting holes" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>v2 in KiCad:</strong> the spiral (orange) inside the cavity outline, connected to the 2.54&nbsp;mm-pitch test point at the top, with the four 2.1&nbsp;mm holes in the corners and the 3.2&nbsp;mm hole at the bottom centre.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>Coil-output test board (schematic).</strong> I also drafted a schematic for a board that measures what the coil produces. The coil's AC output goes through either a bridge rectifier or a voltage doubler, selected by a solder jumper. A switch then routes it either into a BQ25570 harvesting PMIC or into a resistive load bank of 5, 10, 20 and 40&nbsp;Ω, with each resistor switched by a 2N7002 MOSFET from an Arduino Nano. An MCP6002 difference amplifier (gain&nbsp;4, around a buffered 2.5&nbsp;V reference) scales the coil voltage for the Nano's ADC, so output can be compared across rectifier choices and load resistances. <a href="assets/docs/energy-harvester-schematic.pdf" target="_blank" rel="noopener">Full schematic (PDF) ↗</a></p>
+
+        <div class="gallery gallery--story" data-gallery="harvester-schematic">
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/harvester-schematic.png">
+            <img src="assets/images/energy-harvesting/harvester-schematic.png" alt="KiCad schematic of the energy-harvester coil-output test board: rectifier, BQ25570 PMIC, op-amp coil-voltage amplifier, switchable load bank, and Arduino Nano" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Test-board schematic:</strong> the coil input and bridge rectifier (top left), the voltage doubler and its jumper (middle left), the 5/10/20/40&nbsp;Ω MOSFET-switched load bank (bottom left), the MCP6002 coil-voltage amplifier and 2.5&nbsp;V reference (centre), the BQ25570 harvesting PMIC (top centre), and the Arduino Nano that switches the loads and reads the amplified coil voltage (right).</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section"><h3>Design for Manufacture</h3>
+        <p>Both boards were laid out to JLCPCB/PCBWay design rules, with 0.127&nbsp;mm (5&nbsp;mil) track width and spacing so the spiral packs as many turns as possible into the footprint. The 4-layer board relies on depth-controlled cavity milling, so the cavity depth, tolerance, diameter and target layer are written directly on a user layer in the Gerbers for the fab to follow.</p>
+      </section>
+
+      <section class="case-section"><h3>Testing / Validation <span class="case-header__status">In Progress</span></h3>
+        <p>The Gerber packages for both boards are prepared. Electrical testing of the fabricated boards is pending: measuring coil output on the shaker, and later using the test-board design to compare loads and rectification options. No measured results yet.</p>
+      </section>
+
+      <section class="case-section"><h3>Technologies</h3>
+        <ul class="tag-list tag-list--wrap"><li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Planar spiral inductors</li><li>Cavity milling</li><li>BQ25570</li><li>Energy Harvesting</li><li>Magnetics</li></ul>
+      </section>
     </div>
   </dialog>
 
