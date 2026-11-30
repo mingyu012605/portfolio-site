@@ -23,6 +23,8 @@
   --danger: #a33;
   --status-progress-bg: #f4e2b8;
   --status-progress-fg: #7a5a12;
+  --status-done-bg: #d3efdc;
+  --status-done-fg: #1d6b3a;
   --ink: #12233d;
   --ink-2: #0b1930;
   --ink-contrast: #f3f6fb;
@@ -563,6 +565,9 @@ main > section {
   border-radius: 999px;
 }
 .project-carousel__slide-badge--status { background: var(--status-progress-bg); color: var(--status-progress-fg); }
+.project-carousel__slide-badge--done { background: var(--status-done-bg); color: var(--status-done-fg); }
+.project-carousel__slide-badges { position: absolute; top: 0.85rem; left: 0.85rem; z-index: 1; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.project-carousel__slide-badges .project-carousel__slide-badge { position: static; }
 .project-carousel__slide-tag {
   position: absolute;
   bottom: 0.85rem;
