@@ -737,6 +737,21 @@
 
         <p><strong>Measurement &amp; control.</strong> A K-type thermocouple feeds an AD8495 thermocouple amplifier, which an ESP32 reads and passes to an Arduino PID controller. The controller drives a solid-state relay with time-proportioning (on/off duty over a fixed window) and logs temperature over WebSocket for live monitoring.</p>
 
+        <div class="gallery gallery--story" data-gallery="hacker-fab-furnace-tests">
+          <figure class="media gallery__item" data-expected="assets/videos/hacker-fab/furnace-1000c-run.mp4">
+            <video controls muted playsinline preload="none" poster="assets/images/hacker-fab/poster-furnace-1000c-run.jpg" onerror="this.parentElement.classList.add('media--missing')">
+              <source src="assets/videos/hacker-fab/furnace-1000c-run.mp4" type="video/mp4" />
+            </video>
+            <figcaption><strong>Test run at 1000&nbsp;°C:</strong> the furnace reaching its 1000&nbsp;°C target during testing, with the hot zone glowing through the viewport.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/videos/hacker-fab/furnace-oled-display.mp4">
+            <video controls muted playsinline preload="none" poster="assets/images/hacker-fab/poster-furnace-oled-display.jpg" onerror="this.parentElement.classList.add('media--missing')">
+              <source src="assets/videos/hacker-fab/furnace-oled-display.mp4" type="video/mp4" />
+            </video>
+            <figcaption><strong>Live controller display:</strong> an OLED on the control breadboard shows the measured temperature (Temp), the setpoint (SP), and the PID output (Out) as the controller runs.</figcaption>
+          </figure>
+        </div>
+
         <p><strong>Debugging.</strong> While testing the furnace's measurement path, I found that the amplifier/ADC chain saturates at about 750&nbsp;°C, below the 1000&nbsp;°C target. Past that point the reading stops tracking the real temperature, so the PID loop would be controlling on a clipped signal. I reported the limit and the required hardware change to the furnace lead, rather than letting the controller run on a reading that looks valid but is wrong.</p>
 
         <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Temperature logging and furnace characterization are underway, working toward dry-oxidation test runs.</p>
