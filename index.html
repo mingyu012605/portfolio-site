@@ -716,6 +716,14 @@
             <img src="assets/images/hacker-fab/stage-camera-shift.png" alt="Camera view of a sample surface with on-screen focus score, mean brightness, saturation, and measured image shift in pixels and micrometers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
             <figcaption><strong>Calibration view:</strong> the live camera feed with a focus metric (current vs. best), exposure stats, and the measured frame-to-frame shift (dx, dy in pixels and µm, plus correlation response). Comparing this measured shift with the commanded move is how backlash shows up.</figcaption>
           </figure>
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/spinview-calibration-session.png">
+            <img src="assets/images/hacker-fab/spinview-calibration-session.png" alt="Desktop during a calibration session: live camera window with shift readout, PowerShell running the calibration script, and SpinView camera settings" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Camera side: SpinView.</strong> SpinView is the viewer that comes with Teledyne&rsquo;s Spinnaker SDK. I used it to set up the FLIR Blackfly S (BFS-U3-200S6C), with exposure, gain, and image format, while the calibration script runs from PowerShell and shows the live shift readout.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-gui.png">
+            <img src="assets/images/hacker-fab/stepper-gui.png" alt="Hacker Fab stepper GUI with pattern upload, stage position controls, step-size settings, and exposure options" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Motor side: the stepper GUI.</strong> This is the open-source Python GUI from Hacker Fab&rsquo;s stepper repo, launched with <code>uv run src/gui.py</code> and a config that points at the board&rsquo;s serial port. It sends jog and position commands to GRBL on the Arduino, which drives the stage motors, and it also handles pattern upload and exposure.</figcaption>
+          </figure>
         </div>
 
         <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Stage-calibration measurements with the Blackfly S camera are ongoing. I'll publish backlash numbers once they're measured under repeatable conditions.</p>
