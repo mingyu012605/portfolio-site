@@ -390,19 +390,19 @@
         <p>Three clips from testing: the gyro-stabilized pipeline tracking reliably through a full walking loop, the camera-only pipeline running in isolation, and one of the calibration bugs — a gyro under-reading its own rotation — caught on camera mid-test. What the camera and environment were, and how the fix in the first clip came about, follows below.</p>
         <div class="gallery gallery--demo" data-gallery="slam-demo-reel">
           <figure class="media gallery__item" data-expected="assets/videos/slam/gyro-stabilized-retest.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-stabilized-retest.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-stabilized-retest.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/gyro-stabilized-retest.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Working result:</strong> walking away from the start and back with the gyro-stabilized pipeline running — tracking holds for the whole loop.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/slam/camera-only-test.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-camera-only-test.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-camera-only-test.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/camera-only-test.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Camera-only tracking:</strong> the map viewer, an RViz trajectory view, and a gyro diagnostic running side-by-side while isolating the camera from the IMU.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/slam/gyro-360-test.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-360-test.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-360-test.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/gyro-360-test.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>A bug, caught on camera:</strong> rotating the rig exactly one full turn — the tracked heading settles near 315° instead of 360°, the gyro-scale issue that had to be fixed before the retest above worked.</figcaption>
@@ -444,7 +444,7 @@
         </ul>
         <div class="gallery gallery--story" data-gallery="slam-red-pitaya">
           <figure class="media gallery__item" data-expected="assets/videos/slam/red-pitaya-opensim-demo.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-red-pitaya-opensim-demo.jpg" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls loop muted playsinline preload="metadata" poster="assets/images/slam/poster-red-pitaya-opensim-demo.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/red-pitaya-opensim-demo.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Earlier work: Red Pitaya → OpenSim:</strong> moving the IMU by hand while the Red Pitaya streams its data live. On the monitor, the real-time IMU traces and the OpenSim skeleton update together.</figcaption>
@@ -523,19 +523,19 @@
 
         <div class="gallery gallery--story" data-gallery="slam-fix">
           <figure class="media gallery__item" data-expected="assets/videos/slam/gyro-stabilized-retest.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-stabilized-retest.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-stabilized-retest.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/gyro-stabilized-retest.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Loop-closure walk:</strong> walking away from the starting point and back to it with the gyro-stabilized pipeline running — <code>TRACKING OK</code> holds for the whole loop, and the trajectory returning close to its own start is a useful sanity check on drift, separate from the RECENTLY_LOST failures shown further down.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/slam/applying-charuco-calibration-1.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-applying-charuco-calibration-1.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-applying-charuco-calibration-1.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/applying-charuco-calibration-1.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Body-tilt robustness test:</strong> checking whether tracked features still match frame-to-frame once the camera tilts with body lean, rather than only validating the pipeline while held level.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/slam/applying-charuco-calibration-2.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-applying-charuco-calibration-2.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-applying-charuco-calibration-2.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/applying-charuco-calibration-2.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Foot trajectory:</strong> the same corrected pipeline tracking a foot's movement path — the kind of measurement the biomechanics/motion-analysis side of this research actually needs, not just a camera held steady.</figcaption>
@@ -552,7 +552,7 @@
 
         <div class="gallery gallery--story" data-gallery="slam-isolate">
           <figure class="media gallery__item" data-expected="assets/videos/slam/camera-only-test.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-camera-only-test.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-camera-only-test.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/camera-only-test.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Camera-only test setup:</strong> running the camera-only map viewer, an RViz trajectory view, and a separate gyro-only rotation diagnostic side-by-side, specifically to remove the IMU from the SLAM path while still recording what the IMU was reporting for comparison.</figcaption>
@@ -584,7 +584,7 @@
             <figcaption><strong>Axis-mapping reference:</strong> the expected relationship between the plane you physically rotate the rig in and which gyro channel should register it — used as a checklist to rule out (or confirm) a wrong axis-mapping bug before trusting any scale correction.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/slam/gyro-360-test.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-360-test.png" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls muted playsinline preload="none" poster="assets/images/slam/poster-gyro-360-test.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/slam/gyro-360-test.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>360° rotation test:</strong> physically rotating the rig exactly one full turn while watching the integrated gyro heading in RViz. It settles at roughly 315° instead of 360° — a repeatable ~12.5% under-read that pointed at gyro scale rather than random noise as the source of the earlier bad combined-mode trajectory.</figcaption>
@@ -753,7 +753,7 @@
             <figcaption><strong>Test run at 1000&nbsp;°C:</strong> the furnace reaching its 1000&nbsp;°C target during testing, with the hot zone glowing through the viewport.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/hacker-fab/furnace-oled-display.mp4">
-            <video controls muted playsinline preload="none" poster="assets/images/hacker-fab/poster-furnace-oled-display.jpg" onerror="this.parentElement.classList.add('media--missing')">
+            <video controls loop muted playsinline preload="metadata" poster="assets/images/hacker-fab/poster-furnace-oled-display.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/hacker-fab/furnace-oled-display.mp4" type="video/mp4" />
             </video>
             <figcaption><strong>Live controller display:</strong> an OLED on the control breadboard shows the measured temperature (Temp), the setpoint (SP), and the PID output (Out) as the controller runs.</figcaption>

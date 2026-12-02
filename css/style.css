@@ -1217,6 +1217,10 @@ main > section {
 .gallery--story .gallery__item.media--missing {
   min-height: 140px;
 }
+/* Public site: hide gallery slots whose media file hasn't been added yet */
+.gallery .gallery__item.media--missing {
+  display: none;
+}
 /* Demo reel layout: a compact 3-up row of clips up top, ahead of the narrative. */
 .gallery--demo {
   grid-template-columns: repeat(3, 1fr);
