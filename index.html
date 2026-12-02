@@ -692,7 +692,7 @@
         <div class="gallery gallery--story" data-gallery="hacker-fab-stepper-assembly">
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-assembly.jpg">
             <img src="assets/images/hacker-fab/stepper-assembly.jpg" alt="Assembled lithography stepper: motorized XYZ stage with stepper motors, FLIR camera and optics, and the projector and electronics stack on a black base" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>The assembled stepper:</strong> the motorized stage with its stepper motors (left), the FLIR camera and optics looking down the exposure path (centre), and the projector and electronics stack on the base (right).</figcaption>
+            <figcaption><strong>The team&rsquo;s assembled stepper:</strong> the motorized stage with its stepper motors (left), the FLIR camera and optics looking down the exposure path (centre), and the projector and electronics stack on the base (right).</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-stage.jpg">
             <img src="assets/images/hacker-fab/stepper-stage.jpg" alt="Lithography stepper XY stage with micrometer actuators and a NEMA stepper motor, wired to an Arduino CNC shield" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
@@ -712,6 +712,10 @@
         <p><strong>Stage calibration.</strong> Motor step counts only show where the motors <em>think</em> the stage is, so they can't detect backlash in the lead screws or micrometers. To measure actual stage motion, a FLIR Blackfly S camera looks at the sample surface, and image correlation between frames reports the shift in pixels and micrometers alongside a focus score.</p>
 
         <div class="gallery gallery--story" data-gallery="hacker-fab-calibration">
+          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/bench-test-setup.jpg">
+            <img src="assets/images/hacker-fab/bench-test-setup.jpg" alt="Bench test setup: XY stage with stepper motors, FLIR Blackfly S camera with a 10x objective, and an Arduino CNC shield with three stepper drivers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>My bench test setup:</strong> the X/Y stage driven by a GRBL controller on a CNC shield, with a FLIR Blackfly S camera and 10x objective used for camera-based stage characterization.</figcaption>
+          </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stage-camera-shift.png">
             <img src="assets/images/hacker-fab/stage-camera-shift.png" alt="Camera view of a sample surface with on-screen focus score, mean brightness, saturation, and measured image shift in pixels and micrometers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
             <figcaption><strong>Calibration view:</strong> the live camera feed with a focus metric (current vs. best), exposure stats, and the measured frame-to-frame shift (dx, dy in pixels and µm, plus correlation response). Comparing this measured shift with the commanded move is how backlash shows up.</figcaption>
