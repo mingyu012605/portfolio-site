@@ -752,7 +752,7 @@
           </figure>
         </div>
 
-        <p><strong>Debugging.</strong> While testing the furnace's measurement path, I found that the amplifier/ADC chain saturates at about 750&nbsp;°C, below the 1000&nbsp;°C target. Past that point the reading stops tracking the real temperature, so the PID loop would be controlling on a clipped signal. I reported the limit and the required hardware change to the furnace lead, rather than letting the controller run on a reading that looks valid but is wrong.</p>
+        <p><strong>Debugging.</strong> While testing the furnace's measurement path, I found that the amplifier/ADC chain saturates at about 750&nbsp;°C, below the 1000&nbsp;°C target. Past that point the reading stops tracking the real temperature, so the PID loop would be controlling on a clipped signal. I reported the limit and the required hardware change to the furnace lead, rather than letting the controller run on a reading that looks valid but is wrong. With the measurement path updated, the furnace has since reached its 1000&nbsp;°C target (see the test-run video above).</p>
 
         <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Temperature logging and furnace characterization are underway, working toward dry-oxidation test runs.</p>
       </section>
