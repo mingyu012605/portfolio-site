@@ -44,7 +44,7 @@
         : null,
       cx,
       cy,
-      color: circle.classList.contains('hero__node--warm') ? 'var(--accent-2)' : 'var(--accent)',
+      color: circle.classList.contains('hero__node--warm') ? 'var(--node-gold)' : 'var(--accent)',
       edge,
     };
   });

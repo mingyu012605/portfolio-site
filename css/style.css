@@ -17,6 +17,8 @@
   --accent-2: #e0a52e;
   --accent-2-strong: #b98220;
   --accent-2-soft: #fbeed0;
+  --node-gold: #d99a1c;
+  --node-label: #4b5563;
   --accent-3: #2f8f6e;
   --accent-3-strong: #21694f;
   --accent-3-soft: #e2f3ec;
@@ -291,7 +293,7 @@ main > section {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--bg) 45%, var(--accent-2-soft) 100%);
+  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--bg) 45%, color-mix(in srgb, var(--accent-2-soft) 55%, var(--bg)) 100%);
 }
 .hero__inner {
   position: relative;
@@ -310,8 +312,8 @@ main > section {
   height: 100%;
   z-index: 0;
   overflow: visible;
-  opacity: 0.55;
 }
+.hero__graph-edges { opacity: 0.55; }
 .hero__edge {
   stroke: var(--accent);
   stroke-width: 1.5;
@@ -340,7 +342,7 @@ main > section {
   transform-origin: center;
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.2s ease-out;
 }
-.hero__node--warm { fill: var(--accent-2); }
+.hero__node--warm { fill: var(--node-gold); }
 @keyframes hero-node-pop {
   from { opacity: 0; transform: scale(0.3); }
   to { opacity: 1; transform: scale(1); }
@@ -348,7 +350,7 @@ main > section {
 .hero__node-label {
   font-family: var(--font-mono);
   font-size: 13px;
-  fill: var(--text-muted);
+  fill: var(--node-label);
   transform-box: fill-box;
   transform-origin: center;
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -368,6 +370,15 @@ main > section {
 @keyframes hero-hub-ping {
   0% { transform: scale(1); opacity: 0.55; }
   100% { transform: scale(2.4); opacity: 0; }
+}
+
+/* Node-graph legend (drawn inside the graph SVG) */
+.hero__legend-dot { fill: var(--accent); }
+.hero__legend-dot--warm { fill: var(--node-gold); }
+.hero__legend-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--node-label);
 }
 
 @media (max-width: 900px) {
@@ -852,6 +863,8 @@ main > section {
   border: 3px solid var(--border-strong);
 }
 .timeline-item--current::before { border-color: var(--accent); background: var(--accent-2); }
+.timeline-item--done::before { border-color: var(--accent); background: var(--accent); }
+.timeline-item--in-progress::before { border-color: var(--node-gold); background: var(--node-gold); }
 .timeline-item__date {
   font-family: var(--font-mono);
   font-size: 0.78rem;
