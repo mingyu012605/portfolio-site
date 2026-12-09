@@ -791,17 +791,26 @@
             <img src="assets/images/energy-harvesting/coil-board-mechanical-layout.png" alt="KiCad layout of the coil board before the coil was added: board outline, two-pad test point, four 2.1 mm mounting holes and one 3.2 mm mounting hole" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
             <figcaption><strong>Starting point: the mechanical layout.</strong> Before routing any coil, I fixed the board outline, the 2.54&nbsp;mm-pitch two-pad test point, the four 2.1&nbsp;mm corner holes and the 3.2&nbsp;mm (M3) hole so the board would fit the shaker and membrane fixture. Both coil versions use this same footprint.</figcaption>
           </figure>
-          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v1-2layer-gerber.png">
-            <img src="assets/images/energy-harvesting/coil-v1-2layer-gerber.png" alt="Gerber viewer render of the 2-layer coil board: blue top-layer spiral, yellow bottom-layer return trace, test pads, and mounting holes" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>v1 Gerbers (2-layer):</strong> the top-layer spiral (blue) with its bottom-layer return (yellow) running from the centre via to the test pads, plus the mounting holes, as the fab's Gerber viewer renders them.</figcaption>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-kicad-layout.png">
+            <img src="assets/images/energy-harvesting/coil-kicad-layout.png" alt="KiCad PCB editor view of the spiral coil: orange spiral inside a circular outline on a square board, with its inner end returning to a two-pad test point" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>The coil in KiCad:</strong> the printed spiral (orange) inside the circular outline, with the inner end brought back out to the 2.54&nbsp;mm-pitch two-pad test point on the right.</figcaption>
           </figure>
-          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v2-4layer-cavity-gerber.png">
-            <img src="assets/images/energy-harvesting/coil-v2-4layer-cavity-gerber.png" alt="Gerber viewer render of the 4-layer coil board with the inner-layer spiral, cavity outline, and fabrication note for depth-controlled milling" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>v2 Gerbers (4-layer, cavity):</strong> the spiral on an inner layer, the circular cavity outline around it, and the fabrication note on a user layer specifying the milling: top (F.Cu + In1.Cu) down to In2.Cu, 0.8&nbsp;mm ± 0.1&nbsp;mm deep, 11.0&nbsp;mm diameter.</figcaption>
+        </div>
+
+        <p><strong>Holder &amp; assembly.</strong> The coil board sits in a pocket of a holder body, coil face up, with its leads routed out through a groove in the bottom. The membrane carrying the magnet goes on top, clamped at its edge by a ring with four M2 screws, which leaves a gap of about 0.765&nbsp;mm between magnet and coil. The holder mounts on the existing post: the original screw and metal strip come off, the body&rsquo;s bottom recess (Ø14.4&nbsp;mm) fits over the post, and the screw goes back in through a counterbore so its head clamps the body and ends up under the PCB.</p>
+
+        <div class="gallery gallery--story" data-gallery="harvester-holder">
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/harvester-cross-section.png">
+            <img src="assets/images/energy-harvesting/harvester-cross-section.png" alt="Cross-section of the harvester stack: N/S magnet on the membrane, a 0.765 mm gap above the coil PCB, the PCB in the holder pocket, a clamping screw into the post, and the coil lead routed out the side" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Cross-section of the stack:</strong> magnet (N/S) on the membrane, a 0.765&nbsp;mm gap down to the coil on the PCB, the PCB in the holder pocket, and the clamping screw into the post below. Overall height is 10.2&nbsp;mm, with 5&nbsp;mm of clearance above the base; the coil lead (pink) exits the side.</figcaption>
           </figure>
-          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-v2-kicad-layout.png">
-            <img src="assets/images/energy-harvesting/coil-v2-kicad-layout.png" alt="KiCad PCB editor view of the cavity coil board: orange spiral coil inside the cavity outline, two-pad test point, and five mounting holes" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>v2 in KiCad:</strong> the spiral (orange) inside the cavity outline, connected to the 2.54&nbsp;mm-pitch test point at the top, with the four 2.1&nbsp;mm holes in the corners and the 3.2&nbsp;mm hole at the bottom centre.</figcaption>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/holder-solidworks-section.png">
+            <img src="assets/images/energy-harvesting/holder-solidworks-section.png" alt="SolidWorks section view of the holder body showing the PCB pocket, the central counterbore for the clamping screw, and the recess underneath" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Holder body in SolidWorks:</strong> a section view through the centre, showing the PCB pocket on top, the counterbore for the clamping screw, and the recess underneath that fits over the post.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/harvester-assembly-steps.png">
+            <img src="assets/images/energy-harvesting/harvester-assembly-steps.png" alt="Six-step assembly diagram: current setup, remove screw and strip, lower the body over the post, insert and tighten the screw, place the PCB in the pocket, then add membrane with magnet and ring with four M2 screws" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Assembly sequence:</strong> remove the existing screw and metal strip, lower the body over the post, re-insert the screw through the counterbore, drop the PCB into the pocket, then add the membrane with magnet and clamp it with the ring and four M2 screws.</figcaption>
           </figure>
         </div>
 
@@ -824,7 +833,7 @@
       </section>
 
       <section class="case-section"><h3>Technologies</h3>
-        <ul class="tag-list tag-list--wrap"><li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Planar spiral inductors</li><li>Cavity milling</li><li>BQ25570</li><li>Energy Harvesting</li><li>Magnetics</li></ul>
+        <ul class="tag-list tag-list--wrap"><li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Planar spiral inductors</li><li>Cavity milling</li><li>BQ25570</li><li>Energy Harvesting</li><li>Magnetics</li><li>SolidWorks</li></ul>
       </section>
     </div>
   </dialog>
