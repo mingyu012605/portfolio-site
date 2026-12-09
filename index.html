@@ -808,10 +808,6 @@
         <p><strong>v2: 4-layer embedded-cavity coil.</strong> Same footprint and mounting pattern, but a depth-controlled cavity (11.0&nbsp;mm diameter, 0.8&nbsp;±&nbsp;0.1&nbsp;mm deep) is milled from the top through F.Cu and In1.Cu down to In2.Cu. This recesses the coil region so the magnet can sit closer to the windings.</p>
 
         <div class="gallery gallery--story" data-gallery="harvester-coils">
-          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-board-mechanical-layout.png">
-            <img src="assets/images/energy-harvesting/coil-board-mechanical-layout.png" alt="KiCad layout of the coil board before the coil was added: board outline, two-pad test point, four 2.1 mm mounting holes and one 3.2 mm mounting hole" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Starting point: the mechanical layout.</strong> Before routing any coil, I fixed the board outline, the 2.54&nbsp;mm-pitch two-pad test point, the four 2.1&nbsp;mm corner holes and the 3.2&nbsp;mm (M3) hole so the board would fit the shaker and membrane fixture. Both coil versions use this same footprint.</figcaption>
-          </figure>
           <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/coil-kicad-layout.png">
             <img src="assets/images/energy-harvesting/coil-kicad-layout.png" alt="KiCad PCB editor view of the spiral coil: orange spiral inside a circular outline on a square board, with its inner end returning to a two-pad test point" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
             <figcaption><strong>The coil in KiCad:</strong> the printed spiral (orange) inside the circular outline, with the inner end brought back out to the 2.54&nbsp;mm-pitch two-pad test point on the right.</figcaption>
@@ -851,6 +847,29 @@
 
       <section class="case-section"><h3>Testing / Validation <span class="case-header__status">In Progress</span></h3>
         <p>The Gerber packages for both boards are prepared. Electrical testing of the fabricated boards is pending: measuring coil output on the shaker, and later using the test-board design to compare loads and rectification options. No measured results yet.</p>
+
+        <div class="gallery gallery--story" data-gallery="harvester-lab">
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/shaker-test-setup.jpg">
+            <img src="assets/images/energy-harvesting/shaker-test-setup.jpg" alt="Data Physics SignalForce electrodynamic shaker on a red mount, wired to its power amplifier, a breadboard, and an oscilloscope" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Shaker setup:</strong> a Data Physics SignalForce electrodynamic shaker with its power amplifier, a breadboard for connections, and an oscilloscope to read the coil output.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/bench-instruments.jpg">
+            <img src="assets/images/energy-harvesting/bench-instruments.jpg" alt="Bench instruments: Siglent SDG1025 function generator stacked on two Wavetek Meterman bench multimeters labelled for voltage and current, with a second signal generator below" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Bench instruments:</strong> a Siglent SDG1025 function generator to drive the shaker, and two Wavetek Meterman bench multimeters set up as the voltage and current meters.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/harvester-components.jpg">
+            <img src="assets/images/energy-harvesting/harvester-components.jpg" alt="Components laid out on a bench: piezo discs of several sizes in bags, a large piezo speaker, two wireless-charging coil modules with receiver boards, and a row of small cylindrical neodymium magnets" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Components on the bench:</strong> piezo discs from 20 to 35&nbsp;mm and a large piezo speaker, two wireless-charging coil modules with their receiver boards, and small cylindrical neodymium magnets.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/loudspeaker-driver.jpg">
+            <img src="assets/images/energy-harvesting/loudspeaker-driver.jpg" alt="An opened loudspeaker driver with its paper cone, dust cap, and terminal tabs exposed" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Loudspeaker driver:</strong> an opened speaker, a coil and magnet moving a flexible cone, the same coil&ndash;magnet transduction the harvester relies on.</figcaption>
+          </figure>
+          <figure class="media gallery__item" data-expected="assets/images/energy-harvesting/lab-voltera-printer.jpg">
+            <img src="assets/images/energy-harvesting/lab-voltera-printer.jpg" alt="Voltera NOVA direct-write electronics printer on a lab bench with a substrate on its print bed" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
+            <figcaption><strong>Voltera NOVA printer:</strong> the lab&rsquo;s direct-write printer for prototyping printed circuits.</figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="case-section"><h3>Technologies</h3>
