@@ -1376,3 +1376,15 @@ main > section {
   justify-self: center;
   margin-inline: auto;
 }
+
+/* Two-up story gallery (desktop), single column on narrow screens */
+@media (min-width: 760px) {
+  .gallery--story.gallery--pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .gallery--story.gallery--pair .gallery__item img {
+    height: 320px;
+    max-height: none;
+  }
+}

@@ -184,7 +184,7 @@
             <div class="project-carousel__track" data-carousel-track>
 
               <article class="project-carousel__slide" data-dialog="dialog-hacker-fab" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
-                <img src="assets/images/hacker-fab/vanhf-banner.png" alt="Vancouver Hacker Fab banner — student-run micro-fabrication team making chips from scratch" loading="lazy" />
+                <img src="assets/images/hacker-fab/vanhf-banner.png" alt="UBC Hacker Fab banner — student-run micro-fabrication team making chips from scratch" loading="lazy" />
                 <span class="project-carousel__slide-badges">
                   <span class="project-carousel__slide-badge">Design Team</span>
                   <span class="project-carousel__slide-badge project-carousel__slide-badge--status">In Progress</span>
@@ -703,11 +703,7 @@
         <div class="gallery gallery--story" data-gallery="hacker-fab-stepper-assembly">
           <figure class="media gallery__item gallery__item--compact" data-expected="assets/images/hacker-fab/stepper-assembly.jpg">
             <img src="assets/images/hacker-fab/stepper-assembly.jpg" alt="Assembled lithography stepper: motorized XYZ stage with stepper motors, FLIR camera and optics, and the projector and electronics stack on a black base" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>The team&rsquo;s assembled stepper:</strong> the motorized stage with its stepper motors (left), the FLIR camera and optics looking down the exposure path (centre), and the projector and electronics stack on the base (right).</figcaption>
-          </figure>
-          <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-stage.jpg">
-            <img src="assets/images/hacker-fab/stepper-stage.jpg" alt="Lithography stepper XY stage with micrometer actuators and a NEMA stepper motor, wired to an Arduino CNC shield" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>The stage:</strong> the stepper's XY stage, with micrometer heads driven by stepper motors through 3D-printed couplers, wired here to an off-the-shelf Arduino CNC shield. The custom board below replaces that breadboard-level wiring.</figcaption>
+            <figcaption><strong>Stepper · team-built assembly:</strong> the motorized stage with its stepper motors (left), the FLIR camera and optics looking down the exposure path (centre), and the projector and electronics stack on the base (right).</figcaption>
           </figure>
         </div>
 
@@ -716,28 +712,28 @@
         <div class="gallery gallery--story" data-gallery="hacker-fab-stepper-board">
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/motor-board-layout.jpg">
             <img src="assets/images/hacker-fab/motor-board-layout.jpg" alt="KiCad PCB layout of the stepper motor-control board: Arduino Nano footprint, three pairs of 8-pin driver sockets, motor and limit-switch connectors, fuse, barrel jack, and IRLZ44N MOSFET" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Motor-control board in KiCad:</strong> the Arduino Nano on the left, three driver sockets (pairs of 8-pin headers) with motor and limit-switch connectors along the top, and the 12&nbsp;V input (barrel jack, fuse, Schottky diode) plus the IRLZ44N pump switch along the bottom. The +12&nbsp;V rail is routed as a wide trace to each driver's bulk capacitor.</figcaption>
+            <figcaption><strong>Stepper · motor-control board (KiCad):</strong> the Arduino Nano on the left, three driver sockets (pairs of 8-pin headers) with motor and limit-switch connectors along the top, and the 12&nbsp;V input (barrel jack, fuse, Schottky diode) plus the IRLZ44N pump switch along the bottom. The +12&nbsp;V rail is routed as a wide trace to each driver's bulk capacitor.</figcaption>
           </figure>
         </div>
 
         <p><strong>Stage calibration.</strong> Motor step counts only show where the motors <em>think</em> the stage is, so they can't detect backlash in the lead screws or micrometers. To measure actual stage motion, a FLIR Blackfly S camera looks at the sample surface, and image correlation between frames reports the shift in pixels and micrometers alongside a focus score.</p>
 
-        <div class="gallery gallery--story" data-gallery="hacker-fab-calibration">
+        <div class="gallery gallery--story gallery--pair" data-gallery="hacker-fab-calibration">
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/bench-test-setup.jpg">
             <img src="assets/images/hacker-fab/bench-test-setup.jpg" alt="Bench test setup: XY stage with stepper motors, FLIR Blackfly S camera with a 10x objective, and an Arduino CNC shield with three stepper drivers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>My bench test setup:</strong> the X/Y stage driven by a GRBL controller on a CNC shield, with a FLIR Blackfly S camera and 10x objective used for camera-based stage characterization.</figcaption>
+            <figcaption><strong>Stepper · bench test setup:</strong> the X/Y stage driven by a GRBL controller on a CNC shield, with a FLIR Blackfly S camera and 10x objective used for camera-based stage characterization.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stage-camera-shift.png">
             <img src="assets/images/hacker-fab/stage-camera-shift.png" alt="Camera view of a sample surface with on-screen focus score, mean brightness, saturation, and measured image shift in pixels and micrometers" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Calibration view:</strong> the live camera feed with a focus metric (current vs. best), exposure stats, and the measured frame-to-frame shift (dx, dy in pixels and µm, plus correlation response). Comparing this measured shift with the commanded move is how backlash shows up.</figcaption>
+            <figcaption><strong>Stepper · calibration view:</strong> the live camera feed with a focus metric (current vs. best), exposure stats, and the measured frame-to-frame shift (dx, dy in pixels and µm, plus correlation response). Comparing this measured shift with the commanded move is how backlash shows up.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/spinview-calibration-session.png">
             <img src="assets/images/hacker-fab/spinview-calibration-session.png" alt="Desktop during a calibration session: live camera window with shift readout, PowerShell running the calibration script, and SpinView camera settings" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Camera side: SpinView.</strong> SpinView is the viewer that comes with Teledyne&rsquo;s Spinnaker SDK. I used it to set up the FLIR Blackfly S (BFS-U3-200S6C), with exposure, gain, and image format, while the calibration script runs from PowerShell and shows the live shift readout.</figcaption>
+            <figcaption><strong>Stepper · camera software (SpinView):</strong> the viewer that comes with Teledyne&rsquo;s Spinnaker SDK. I used it to set up the FLIR Blackfly S (BFS-U3-200S6C), with exposure, gain, and image format, while the calibration script runs from PowerShell and shows the live shift readout.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/stepper-gui.png">
             <img src="assets/images/hacker-fab/stepper-gui.png" alt="Hacker Fab stepper GUI with pattern upload, stage position controls, step-size settings, and exposure options" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Motor side: the stepper GUI.</strong> This is the open-source Python GUI from Hacker Fab&rsquo;s stepper repo, launched with <code>uv run src/gui.py</code> and a config that points at the board&rsquo;s serial port. It sends jog and position commands to GRBL on the Arduino, which drives the stage motors, and it also handles pattern upload and exposure.</figcaption>
+            <figcaption><strong>Stepper · motion GUI:</strong> the open-source Python GUI from Hacker Fab&rsquo;s stepper repo, launched with <code>uv run src/gui.py</code> and a config that points at the board&rsquo;s serial port. It sends jog and position commands to GRBL on the Arduino, which drives the stage motors, and it also handles pattern upload and exposure.</figcaption>
           </figure>
         </div>
 
@@ -747,31 +743,31 @@
       <section class="case-section"><h3>Part 2 — Tube Furnace</h3>
         <p>The furnace heats samples inside a tube for thin-film and oxidation experiments, targeting up to 1000&nbsp;°C, so it needs temperature measurement and control it can trust across that whole range.</p>
 
-        <div class="gallery gallery--story" data-gallery="hacker-fab-furnace">
+        <div class="gallery gallery--story gallery--pair" data-gallery="hacker-fab-furnace">
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/furnace-tube-heater.jpg">
             <img src="assets/images/hacker-fab/furnace-tube-heater.jpg" alt="Clear furnace tube with a heating element wound around its middle section and coated, resting on aluminium foil on an oven tray" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>The furnace tube:</strong> the clear process tube with the heating element wound around its middle section and coated, during the furnace build.</figcaption>
+            <figcaption><strong>Furnace · process tube:</strong> the clear process tube with the heating element wound around its middle section and coated, during the furnace build.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/images/hacker-fab/furnace-setup.jpg">
             <img src="assets/images/hacker-fab/furnace-setup.jpg" alt="Tube furnace bench setup: furnace enclosure, solid-state relay on a metal plate, breadboard with ESP32 and thermocouple amplifier, buck converter, and laptop" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Furnace bench setup:</strong> the furnace enclosure (top), the solid-state relay mounted on a metal plate (right), and the breadboard with the ESP32 and thermocouple amplifier (centre), powered from a buck converter (left), with the laptop logging over WebSocket.</figcaption>
+            <figcaption><strong>Furnace · bench setup:</strong> the furnace enclosure (top), the solid-state relay mounted on a metal plate (right), and the breadboard with the ESP32 and thermocouple amplifier (centre), powered from a buck converter (left), with the laptop logging over WebSocket.</figcaption>
           </figure>
         </div>
 
         <p><strong>Measurement &amp; control.</strong> A K-type thermocouple feeds an AD8495 thermocouple amplifier, which an ESP32 reads and passes to an Arduino PID controller. The controller drives a solid-state relay with time-proportioning (on/off duty over a fixed window) and logs temperature over WebSocket for live monitoring.</p>
 
-        <div class="gallery gallery--story" data-gallery="hacker-fab-furnace-tests">
+        <div class="gallery gallery--story gallery--pair" data-gallery="hacker-fab-furnace-tests">
           <figure class="media gallery__item" data-expected="assets/videos/hacker-fab/furnace-1000c-run.mp4">
             <video controls muted playsinline preload="none" poster="assets/images/hacker-fab/poster-furnace-1000c-run.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/hacker-fab/furnace-1000c-run.mp4" type="video/mp4" />
             </video>
-            <figcaption><strong>Test run at 1000&nbsp;°C:</strong> the furnace reaching its 1000&nbsp;°C target during testing, with the hot zone glowing through the viewport.</figcaption>
+            <figcaption><strong>Furnace · 1000&nbsp;°C test run:</strong> the clip opens on the serial monitor logging temperature readings around 1000&nbsp;°C, then pans to the furnace with the hot zone glowing through the viewport.</figcaption>
           </figure>
           <figure class="media gallery__item" data-expected="assets/videos/hacker-fab/furnace-oled-display.mp4">
             <video controls loop muted playsinline preload="metadata" poster="assets/images/hacker-fab/poster-furnace-oled-display.jpg" onerror="this.parentElement.classList.add('media--missing')">
               <source src="assets/videos/hacker-fab/furnace-oled-display.mp4" type="video/mp4" />
             </video>
-            <figcaption><strong>Live controller display:</strong> an OLED on the control breadboard shows the measured temperature (Temp), the setpoint (SP), and the PID output (Out) as the controller runs.</figcaption>
+            <figcaption><strong>Furnace · live controller display:</strong> an OLED on the control breadboard shows the measured temperature (Temp), the setpoint (SP), and the PID output (Out) as the controller runs.</figcaption>
           </figure>
         </div>
 
