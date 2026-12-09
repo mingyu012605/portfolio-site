@@ -29,7 +29,6 @@
         <li><a href="#about" class="nav__link">About</a></li>
         <li><a href="#projects" class="nav__link">Projects</a></li>
         <li><a href="#experience" class="nav__link">Experience</a></li>
-        <li><a href="#blog" class="nav__link">Blog</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
       </ul>
       <a class="nav__external" href="https://github.com/mingyu012605" target="_blank" rel="noopener">GitHub ↗</a>
@@ -172,15 +171,6 @@
                 <span class="project-carousel__slide-tag">UBC Hacker Fab — Stepper &amp; Furnace</span>
               </article>
 
-              <article class="project-carousel__slide" data-dialog="dialog-slam" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
-                <img src="assets/images/slam/slam-live-demo-collage.png" alt="Live SLAM system demo: ORB-SLAM3 map viewer, live camera feed, and tracked keypoints running alongside the ROS2 pipeline code" loading="lazy" />
-                <span class="project-carousel__slide-badges">
-                  <span class="project-carousel__slide-badge">Kinesiology Research</span>
-                  <span class="project-carousel__slide-badge project-carousel__slide-badge--done">Done</span>
-                </span>
-                <span class="project-carousel__slide-tag">Sensorimotor Physiology Research</span>
-              </article>
-
               <article class="project-carousel__slide" data-dialog="dialog-energy-harvesting" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
                 <img src="assets/images/energy-harvesting/harvester-schematic-cover.png" alt="KiCad schematic of the energy-harvester coil-output test board: rectifier, BQ25570 PMIC, op-amp coil-voltage amplifier, switchable load bank, and Arduino Nano" loading="lazy" />
                 <span class="project-carousel__slide-badges">
@@ -188,6 +178,15 @@
                   <span class="project-carousel__slide-badge project-carousel__slide-badge--status">In Progress</span>
                 </span>
                 <span class="project-carousel__slide-tag">Energy Harvesting — PCB Coils</span>
+              </article>
+
+              <article class="project-carousel__slide" data-dialog="dialog-slam" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
+                <img src="assets/images/slam/slam-live-demo-collage.png" alt="Live SLAM system demo: ORB-SLAM3 map viewer, live camera feed, and tracked keypoints running alongside the ROS2 pipeline code" loading="lazy" />
+                <span class="project-carousel__slide-badges">
+                  <span class="project-carousel__slide-badge">Kinesiology Research</span>
+                  <span class="project-carousel__slide-badge project-carousel__slide-badge--done">Internship Complete</span>
+                </span>
+                <span class="project-carousel__slide-tag">Sensorimotor Physiology Research</span>
               </article>
 
               <article class="project-carousel__slide" data-dialog="dialog-formalink" data-carousel-slide tabindex="0" role="button" aria-haspopup="dialog">
@@ -237,6 +236,16 @@
             </div>
 
             <div class="project-carousel__detail-panel" data-carousel-panel hidden>
+              <p class="project-carousel__detail-meta">Electrical Research</p>
+              <h3 class="project-carousel__detail-title">Energy Harvesting — Magnet–Membrane Vibration Harvester</h3>
+              <p class="project-carousel__detail-desc">Research assistant designing PCB coils for an electromagnetic vibration energy harvester — 2-layer planar and 4-layer embedded-cavity spiral inductors, plus a coil-output test-board schematic.</p>
+              <ul class="tag-list">
+                <li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Energy Harvesting</li><li>Magnetics</li>
+              </ul>
+              <button class="case-study-btn" data-dialog="dialog-energy-harvesting" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
+            </div>
+
+            <div class="project-carousel__detail-panel" data-carousel-panel hidden>
               <p class="project-carousel__detail-meta">Kinesiology Research</p>
               <h3 class="project-carousel__detail-title">Sensorimotor Physiology Research</h3>
               <p class="project-carousel__detail-desc">UBC research internship building a real-time sensing and Visual-Inertial SLAM pipeline — Raspberry Pi camera, 208&nbsp;Hz IMU, ORB-SLAM3, fisheye calibration, and physical movement validation.</p>
@@ -245,16 +254,6 @@
               </ul>
               <p class="project-carousel__detail-metric">2.5 cm ATE RMSE on the TUM RGB-D benchmark</p>
               <button class="case-study-btn" data-dialog="dialog-slam" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
-            </div>
-
-            <div class="project-carousel__detail-panel" data-carousel-panel hidden>
-              <p class="project-carousel__detail-meta">Electrical Research</p>
-              <h3 class="project-carousel__detail-title">Energy Harvesting — Magnet–Membrane Vibration Harvester</h3>
-              <p class="project-carousel__detail-desc">Research assistant designing PCB coils for an electromagnetic vibration energy harvester — 2-layer planar and 4-layer embedded-cavity spiral inductors, plus a coil-output test-board schematic.</p>
-              <ul class="tag-list">
-                <li>KiCad</li><li>PCB Design</li><li>Gerber</li><li>Energy Harvesting</li><li>Magnetics</li>
-              </ul>
-              <button class="case-study-btn" data-dialog="dialog-energy-harvesting" data-carousel-view>View case study <span class="link-cta__arrow" aria-hidden="true">→</span></button>
             </div>
 
             <div class="project-carousel__detail-panel" data-carousel-panel hidden>
@@ -324,15 +323,6 @@
             <p class="timeline-item__org">University of British Columbia</p>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ================= BLOG ================= -->
-    <section id="blog" class="blog">
-      <div class="section-inner section-inner--narrow reveal">
-        <p class="section-eyebrow"><span class="section-eyebrow__num">04</span><span class="section-eyebrow__dash" aria-hidden="true"></span></p>
-        <h2 class="section-title">Blog</h2>
-        <p class="blog-empty">No posts yet &mdash; check back soon.</p>
       </div>
     </section>
 
@@ -766,7 +756,7 @@
 
         <p><strong>Debugging.</strong> While testing the furnace's measurement path, I found that the amplifier/ADC chain saturates at about 750&nbsp;°C, below the 1000&nbsp;°C target. Past that point the reading stops tracking the real temperature, so the PID loop would be controlling on a clipped signal. I reported the limit and the required hardware change to the furnace lead, rather than letting the controller run on a reading that looks valid but is wrong. With the measurement path updated, the furnace has since reached its 1000&nbsp;°C target (see the test-run video above).</p>
 
-        <p><strong>Status</strong> <span class="case-header__status">In Progress</span> Temperature logging and furnace characterization are underway, working toward dry-oxidation test runs.</p>
+        <p><strong>Status</strong> <span class="case-header__status">In Progress</span> The furnace has reached its 1000&nbsp;°C target; temperature logging and characterization are underway, working toward dry-oxidation test runs.</p>
       </section>
 
       <section class="case-section"><h3>Technologies</h3>
@@ -1011,7 +1001,7 @@
         <div class="gallery gallery--story" data-gallery="topology-results">
           <figure class="media gallery__item" data-expected="assets/images/topology/constrained-rmin30.png">
             <img src="assets/images/topology/constrained-rmin30.png" alt="Final converged, manufacturable topology result" loading="lazy" onerror="this.parentElement.classList.add('media--missing')" />
-            <figcaption><strong>Final layout:</strong> the manufacturable material distribution (rmin = 3.0) the SIMP/MMA solver settled on for the combined thruster and hydrostatic load cases — chosen for buildability rather than the lowest possible compliance.</figcaption>
+            <figcaption><strong>Selected layout:</strong> the manufacturable material distribution (rmin = 3.0) the SIMP/MMA solver settled on for the combined thruster and hydrostatic load cases — chosen for buildability rather than the lowest possible compliance.</figcaption>
           </figure>
         </div>
       </section>
